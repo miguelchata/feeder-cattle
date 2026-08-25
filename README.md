@@ -8,3 +8,4 @@ Features:
 - Calculate the unit cost
 - Calculate total cost
 - Percentage for each meal
+- Show limit secure to feed
