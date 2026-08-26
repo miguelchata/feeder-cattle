@@ -9,3 +9,4 @@ Features:
 - Calculate total cost
 - Percentage for each meal
 - Show limit secure to feed
+- Show total meal amount 
