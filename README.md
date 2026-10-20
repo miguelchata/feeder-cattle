@@ -8,4 +8,5 @@ Features:
 - Calculate the unit cost
 - Calculate total cost
 - Percentage for each meal
-- Show limit secure to feed and water
+- Show limit secure to feed
+- Show limit secure of water
