@@ -10,3 +10,4 @@ Features:
 - Percentage for each meal
 - Show limit secure to feed
 - Show limit secure of water
+- Show limit secure of resources
